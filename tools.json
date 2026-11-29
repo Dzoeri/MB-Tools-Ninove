@@ -3168,10 +3168,6 @@
     "locatie": "Magazijn: Rek 1523 - Schap 0509"
   },
   {
-    "nummer": "242 589 00 63 00",
-    "locatie": "Magazijn: Rek 1523 - Schap 0509"
-  },
-  {
     "nummer": "243 588 00 32 00",
     "locatie": "Magazijn: Rek 1523 - Schap 0603"
   },
@@ -3238,10 +3234,6 @@
   {
     "nummer": "254 589 00 23 00",
     "locatie": "Magazijn: Rek 1518 - Schap 0304"
-  },
-  {
-    "nummer": "254 589 01 15 00",
-    "locatie": "Magazijn: Rek 1523 - Schap 0404"
   },
   {
     "nummer": "254 589 01 15 00",
@@ -3857,7 +3849,7 @@
   },
   {
     "nummer": "352 589 11 63 00",
-    "locatie": "Werkplaats: NFZ - Kasr Rij 1"
+    "locatie": "Werkplaats: NFZ - Kast Rij 1"
   },
   {
     "nummer": "355 589 01 63 00",
@@ -4086,10 +4078,6 @@
   {
     "nummer": "447 588 00 31 00",
     "locatie": "Magazijn: Rek 1523 - Schap 0402"
-  },
-  {
-    "nummer": "447 589 00 62 00",
-    "locatie": "Magazijn: Rek 1"
   },
   {
     "nummer": "447 589 00 62 00",
@@ -4645,7 +4633,7 @@
   },
   {
     "nummer": "607 589 01 63 00",
-    "locatie": "Magazijn: Bord B"
+    "locatie": "Werkplaats: Bord B"
   },
   {
     "nummer": "607 589 01 91 00",
@@ -6061,10 +6049,6 @@
   },
   {
     "nummer": "725 589 03 90 00",
-    "locatie": "Magazijn: Rek 1522 - Schap 0207"
-  },
-  {
-    "nummer": "725 589 03 90 00",
     "locatie": "Magazijn: Rek 1518 - Schap 0508"
   },
   {
@@ -6269,7 +6253,7 @@
   },
   {
     "nummer": "765 589 03 63 00",
-    "locatie": "Werkplaats: NFZ - Kast Rij6"
+    "locatie": "Werkplaats: NFZ - Kast Rij 6"
   },
   {
     "nummer": "765 589 04 14 00",
