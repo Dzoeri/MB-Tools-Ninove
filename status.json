@@ -139,18 +139,6 @@
         }
       ]
     },
-    "168 589 01 21 00||Magazijn: Rek 1508 - Schap 0107": {
-      "status": "beschikbaar",
-      "nummer": "168 589 01 21 00",
-      "locatie": "Magazijn: Rek 1508 - Schap 0107",
-      "geschiedenis": [
-        {
-          "gebruiker": "Joeri",
-          "van": "2026-03-06T10:08:04.625Z",
-          "tot": "2026-03-06T11:02:48.134Z"
-        }
-      ]
-    },
     "208 589 00 77 00||Magazijn: Rek 1522 - Schap 0209": {
       "status": "beschikbaar",
       "nummer": "208 589 00 77 00",
